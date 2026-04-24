@@ -1,0 +1,36 @@
+@model MovieApp.Models.Movie
+
+@{
+    ViewData["Title"] = "Film Sil";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-8 col-lg-6">
+        <div class="alert alert-danger mb-4" role="alert">
+            <h4 class="alert-heading"><i class="bi bi-exclamation-triangle-fill"></i> Dikkat!</h4>
+            <p><strong>@Model.Title</strong> isimli filmi silmek istediğinize emin misiniz? Bu işlem geri alınamaz.</p>
+        </div>
+
+        <div class="card shadow-sm border-danger">
+            <div class="card-body">
+                <dl class="row mb-0">
+                    <dt class="col-sm-4">Tür</dt>
+                    <dd class="col-sm-8">@Model.Genre</dd>
+
+                    <dt class="col-sm-4">Vizyon Tarihi</dt>
+                    <dd class="col-sm-8">@Model.ReleaseDate.ToString("dd.MM.yyyy")</dd>
+
+                    <dt class="col-sm-4">Fiyat</dt>
+                    <dd class="col-sm-8 text-success fw-bold">@Model.Price.ToString("C")</dd>
+                </dl>
+            </div>
+            <div class="card-footer bg-white border-top-0 d-flex justify-content-between pb-3">
+                <form asp-action="Delete">
+                    <input type="hidden" asp-for="Id" />
+                    <a asp-action="Index" class="btn btn-outline-secondary">İptal</a>
+                    <button type="submit" class="btn btn-danger px-4">Evet, Sil</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

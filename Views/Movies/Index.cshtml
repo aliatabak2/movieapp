@@ -1,0 +1,36 @@
+@model IEnumerable<MovieApp.Models.Movie>
+
+@{
+    ViewData["Title"] = "Filmler";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4 mt-4">
+    <h2>Popüler Filmler</h2>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 row-cols-lg-4 g-4">
+    @foreach (var item in Model) {
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                @if (!string.IsNullOrEmpty(item.ImageUrl))
+                {
+                    <img src="@item.ImageUrl" class="card-img-top" alt="@item.Title" style="object-fit: cover; height: 350px;">
+                }
+                else
+                {
+                    <div class="card-img-top bg-secondary d-flex justify-content-center align-items-center text-white" style="height: 350px;">
+                        <span>Resim Yok</span>
+                    </div>
+                }
+                <div class="card-body">
+                    <h5 class="card-title text-truncate" title="@item.Title">@item.Title</h5>
+                    <p class="card-text text-muted small">@item.Genre | @item.ReleaseDate.ToString("dd.MM.yyyy")</p>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <span class="fs-5 fw-bold text-success">@item.Price.ToString("C")</span>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-dark">Detaylar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
