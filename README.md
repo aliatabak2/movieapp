@@ -2,7 +2,7 @@
 
 MovieApp, ASP.NET Core MVC mimarisi kullanılarak geliştirilmiş, modern ve dinamik bir film kataloglama uygulamasıdır. Kullanıcıların filmleri listeleyip inceleyebileceği, yöneticilerin ise filmleri ekleyip çıkarabileceği sade bir web sitesidir.
 
-## Özellikler ✨
+## Özellikler 
 
 - **Film Listeleme (Müşteri Yüzü):** Kullanıcılar anasayfada popüler filmleri Bootstrap destekli şık bir grid (ızgara) yapısında kartlar halinde görebilir.
 - **Detaylı Görünüm:** Kullanıcılar filmin detaylarına tıklayarak filmin konusunu (açıklamasını), vizyon tarihini, fiyatını ve türünü inceleyebilir.
@@ -10,13 +10,12 @@ MovieApp, ASP.NET Core MVC mimarisi kullanılarak geliştirilmiş, modern ve din
 - **CRUD İşlemleri:** Admin panelinden sisteme yeni film eklenebilir, var olan filmlerin detayları (afiş, konu vb.) güncellenebilir veya filmler tamamen silinebilir.
 - **Modern Tasarım:** Arayüzde tamamen Bootstrap 5 ve Bootstrap Icons kullanılmış, Navbar "Dark Mode" temasına uyarlanmıştır.
 
-## Kullanılan Teknolojiler 🛠️
-
+## Kullanılan Teknolojiler 
 - **Backend:** C#, ASP.NET Core 9.0, MVC (Model-View-Controller)
 - **Frontend:** HTML5, CSS3, Razor Pages, Bootstrap 5
 - **Veritabanı:** SQLite & Entity Framework Core (Code-First yaklaşımı kullanılmıştır)
 
-## Projeyi Çalıştırma Yönergesi 🚀
+## Projeyi Çalıştırma Yönergesi
 
 Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
 
@@ -36,12 +35,10 @@ Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları i
      ```
    - Proje derlendikten sonra terminalde size gösterilecek olan `http://localhost:5037` veya `https://localhost:7068` adreslerinden birini tarayıcınıza yapıştırarak siteye girebilirsiniz.
 
-## Proje Yapısı Hakkında Kısa Bilgi 📁
+## Proje Yapısı Hakkında Kısa Bilgi 
 
 - `Models/Movie.cs`: Filmlerimizin veritabanı şablonudur (Adı, Türü, Açıklaması vb.)
 - `Controllers/MoviesController.cs`: Müşterilerin anasayfaya erişmesini ve detayları okumasını sağlayan kontrolcüdür.
 - `Controllers/AdminController.cs`: Sadece yöneticilere açık olan ve formlardan (Create, Edit) gelen verileri veritabanına işleyen kontrolcüdür.
 - `Views/`: Tüm HTML/CSS arayüz tasarımlarının ve formların bulunduğu kısımdır.
 
-## Lisans
-Bu proje eğitim ve kişisel kullanım amaçlıdır.
